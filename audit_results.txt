@@ -1,0 +1,10 @@
+Independent concrete reference audit of archived one-error trials, zero and one check
+Cases: 256; topologies: 16; one-error trials: 2048; all eight first checks informative in every trial.
+Concrete reference evaluations (including pre-action): 9520
+zero: 1143/2048 = 55.8105%
+dependency_first: 1570/2048 = 76.6602%
+greedy: 1783/2048 = 87.0605%
+optimal: 1780/2048 = 86.9141%
+Random: 10560/16384 equally likely first-check choices = 64.4531%
+Wrong definite decisions: {'zero': 0, 'random_possible': 0, 'dependency_first': 0, 'greedy': 0, 'optimal': 0}
+PASS: all archived one-check coverage indicators and zero-check coverage reproduced using the concrete reference evaluator.

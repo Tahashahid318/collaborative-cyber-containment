@@ -1,0 +1,19 @@
+Repository packaging verification — 28 December 2026
+
+The original Python source and archived CSV files were copied unchanged.
+Environment: Python 3.12.16; NumPy 2.3.5; pandas 2.2.3.
+
+The archived check_one.py audit passed for 2,048 single-error trials.
+Both experiment CSV files were regenerated in a separate temporary directory.
+Their SHA-256 digests matched the archived CSV files exactly:
+
+budgetpilot_noattest.csv
+1e88eeb0e13621c5201bf6860834095cb99a5fac199a6794fcebbc571e5257fd
+
+budgetpilot_attested.csv
+93d9bd432e26ff5d19a45ac89f692284cec7046de443ee0782a6aa18e0fc7781
+
+Both regenerated textual summaries also matched the archived summaries.
+
+This checks computational reproducibility of the exploratory pilot.
+It does not constitute external validation or operational evidence.

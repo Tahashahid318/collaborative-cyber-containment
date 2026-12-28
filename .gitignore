@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+pilot/cases.csv.gz
+pilot/traces.csv.gz
+pilot/topologies.json
+pilot/run_summary.json
